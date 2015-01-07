@@ -1,5 +1,3 @@
-Local Server Setup(cli)
-=====
 - Type svn on your command line to see if you have svn or download before preceding.
   - svn: svn://svn.dldcc.bcm.edu/svn/repo/nursa
   - pwd: Request your password
