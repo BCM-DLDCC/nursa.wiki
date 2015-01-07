@@ -4,9 +4,12 @@
 - Download JBoss Rename the folder to JBoss(7)
 - Download MVN
 - Download Java and set JAVA_HOME
-  `$ vim .bash_profile 
-  export JAVA_HOME=$(/usr/libexec/java_home)
-  source .bash_profile`
+
+  `$ vim .bash_profile`
+
+  `export JAVA_HOME=$(/usr/libexec/java_home)`
+
+  `source .bash_profile`
 
 - Request standalone-full.xml file from a co-worker and copy the content to standalone.xml file in JBOSS->standalone->configuration
 - Copy files in JBoss: nursa3->surver->hibernate in /JBOSS_HOME/modules/org/hibernate/main
