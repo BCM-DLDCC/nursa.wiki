@@ -1,3 +1,4 @@
+**nursa3 folder is located in the trunk of the nursa svn directory**
 - Check that you have downloaded a Subversion (svn) client by typing svn into a command line.
   - svn: svn://svn.dldcc.bcm.edu/svn/repo/nursa
   - pwd: Request your password
