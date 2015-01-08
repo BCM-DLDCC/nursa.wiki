@@ -17,16 +17,16 @@
 
   `source .bash_profile`
 
-- Copy nursa3->server->standalone-full.xml file content to standalone.xml file in JBOSS->standalone->configuration
+- Copy `nursa3->server->standalone-full.xml` file content to `standalone.xml` file in `JBOSS->standalone->configuration`
 
-- Copy files from nursa3->server->hibernate to /JBOSS_HOME/modules/org/hibernate/main
+- Copy files from `nursa3->server->hibernate` to `/JBOSS_HOME/modules/org/hibernate/main`
 
-- Download and place an Oracle 11g driver in JBOSS_HOME->modules
+- Download and place an Oracle 11g driver in `JBOSS_HOME->modules`
 
-- Run JBoss->bin->standalone.sh
+- Run `JBoss->bin->standalone.sh`
 
-- Browse to nursa->trunk->nursa3 and run mvn clean package
+- Browse to `nursa->trunk->nursa3` and run mvn clean package
 
-- Browse to nursa->trunk->nursa3->target, copy and paste nursa.war file in jboss->standalone->deployments and watch the logs for errors and failures
+- Browse to `nursa->trunk->nursa3->target`, copy and paste nursa.war file in `jboss->standalone->deployments` and watch the logs for errors and failures
 
 - Your local server should be running now on http://localhost:8084/
