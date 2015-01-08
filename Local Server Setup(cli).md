@@ -12,7 +12,7 @@
 
   `source .bash_profile`
 
-- Request standalone-full.xml file from a co-worker and copy the content to standalone.xml file in JBOSS->standalone->configuration (QUESTION: can this be obtained from svn or github?)
+- Copy from nursa3->server->standalone-full.xml file content to standalone.xml file in JBOSS->standalone->configuration (QUESTION: can this be obtained from svn or github?)
 - Copy files from (QUESTION: is this an svn directory?) nursa3->server->hibernate to /JBOSS_HOME/modules/org/hibernate/main
 - Download and place an Oracle 11g driver in JBOSS_HOME->modules
 - Run JBoss->bin->standalone.sh
