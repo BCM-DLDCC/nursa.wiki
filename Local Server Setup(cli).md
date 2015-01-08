@@ -14,7 +14,7 @@
 
 - Request standalone-full.xml file from a co-worker and copy the content to standalone.xml file in JBOSS->standalone->configuration (QUESTION: can this be obtained from svn or github?)
 - Copy files from (QUESTION: is this an svn directory?) nursa3->server->hibernate to /JBOSS_HOME/modules/org/hibernate/main
-- Download and place an Oracle 11g driver in JBOSS_HOME (QUESTION: which subdirectory? JBOSS_HOME/.......)
+- Download and place an Oracle 11g driver in JBOSS_HOME->modules
 - Run JBoss->bin->standalone.sh
 - Browse to nursa->trunk->nursa3 and run mvn clean package
 - Browse to nursa->trunk->nursa3->target, copy and paste nursa.war file in jboss->standalone->deployments and watch the logs for errors and failures
