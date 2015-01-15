@@ -25,7 +25,7 @@
 
 - Run `JBoss->bin->standalone.sh`
 
-- Browse to `nursa->trunk->nursa3` and run mvn clean package
+- Browse to `nursa->trunk->nursa3` and run `mvn clean package`
 
 - Browse to `nursa->trunk->nursa3->target`, copy and paste nursa.war file in `jboss->standalone->deployments` and watch the logs for errors and failures
 
