@@ -21,7 +21,7 @@
 
 - Copy files from `nursa3->server->hibernate` to `/JBOSS_HOME/modules/org/hibernate/main`
 
-- Download and place an Oracle 11g driver in `JBOSS_HOME->modules->oracle->jdbc->main`
+- Request Oracle driver from a co-worker and place it in `JBOSS_HOME->modules`
 
 - Run `JBoss->bin->standalone.sh`
 
