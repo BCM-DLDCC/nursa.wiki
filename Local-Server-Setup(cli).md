@@ -21,6 +21,8 @@
 
 - Copy files from `nursa3->server->hibernate` to `/JBOSS_HOME/modules/org/hibernate/main`
 
+- Refer to the word document in `nursa3->server->jaxrs2-resteasy-upgrade` and copy the files.
+
 - Request Oracle driver from a co-worker and place it in `JBOSS_HOME->modules`
 
 - Run `JBoss->bin->standalone.sh`
